@@ -17,8 +17,12 @@ The prediction is based on several key features:
 - **Streamlit**: For creating the web application.
 - **Joblib**: For saving and loading the machine learning model.
 
+
+
   Run the Streamlit app
   in terminal: streamlit run app.py
 
   🖼️ App Preview
+
+  
   <img width="788" height="930" alt="web ui" src="https://github.com/user-attachments/assets/19d46932-99f9-48db-8db9-a1d893c828cd" />
